@@ -11,7 +11,7 @@ La descripción del formato de estos archivos y la organización de las carpetas
 [este documento](https://docs.google.com/document/d/1OKOIdPMv3BasGZXqVmtVBWVIATrPfyPUbK8qXjXPwGU/edit).
 Te recomendamos leerlo **después** de leer la wiki.
 
-También, no olvides leer la sección de [convenciones](#convenciones).
+También, no olvides leer la sección de [convenciones](Convenciones).
 
 # Inicialización de un nuevo repositorio
 
