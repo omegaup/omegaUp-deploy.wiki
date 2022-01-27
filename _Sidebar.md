@@ -7,7 +7,7 @@
   1. [Especificación del problema](Especificación-del-problema)
   2. [Pruebas (`tests`)](Pruebas)
   3. [Solución oficial (`solutions/solution.[lang]`)](Solución-oficial)
-  4. [Otras soluciones (`solutions`)][Otras-soluciones]
+  4. [Otras soluciones (`solutions`)](Otras-soluciones)
   5. [Casos (`cases`)](Casos)
   6. [Redacción (`statements/es.markdown`)](Redacción)
   7. [Explicación (`solutions/es.markdown`)](Explicación)
