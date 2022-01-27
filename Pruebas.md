@@ -1,6 +1,6 @@
 - En este paso, escribimos pruebas que verifiquen los casos de prueba. Puedes
   escribir las pruebas en cualquier lenguaje aceptado por omegaUp.
-  - En este repositorio usualmente utilizamos Python con
+  - Sugerimos utilizar Python con
     [libomegaup](https://github.com/omegaup/libomegaup). Puedes revisar otros
     problemas de concursos pasados para ver cómo escribir las pruebas.
 - Para problemas de C++, el evaluador debe checar que la entrada sea válida
