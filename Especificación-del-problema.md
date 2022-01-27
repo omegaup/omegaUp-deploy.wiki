@@ -14,7 +14,7 @@
   - Descripción de las subtareas, de haber. Cada subtarea tiene que
     tener un identificador único que las distinga, de preferencia
     descriptivo en vez de `sub1` o similares.
-    (Más detalles en la sección de [pruebas](#2-pruebas-tests).)
+    (Más detalles en la sección de [pruebas](Pruebas).)
 - Agrega por lo menos un caso de prueba válido en `cases`:
   por ejemplo, el caso de ejemplo en `cases/sample.0.in` y `cases/sample.0.out`.
   El nombre no es estricto, pero es útil poder identificar los
