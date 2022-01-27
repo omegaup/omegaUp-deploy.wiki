@@ -1,5 +1,5 @@
 - A menos de que la solución oficial no pueda usarse para generar las salidas
-  (ver la sección de [Casos (`cases/`)](Casos), sólamente se hace
+  (ver la sección de [Casos](Casos), sólamente se hace
   commit a las entradas de los casos de prueba (`.in`). Los `.out` se generan
   automáticamente con la solución oficial.
 - Cuando hay casos agrupados, el primer caso en el `testplan` debe tener el
