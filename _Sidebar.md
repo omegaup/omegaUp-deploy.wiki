@@ -1,8 +1,8 @@
 * [Inicio](Home)
 * [Inicialización del repositorio](Inicialización-del-repositorio)
-  1. Prerrequisitos
-  2. Inicialización de un nuevo repositorio
-  3. Cómo correr los tests localmente
+  1. [Prerrequisitos](Inicialización-del-repositorio#prerrequisitos)
+  2. [Inicialización de un nuevo repositorio](Inicialización-del-repositorio#inicialización-de-un-nuevo-repositorio)
+  3. [Cómo correr los tests localmente](Inicialización-del-repositorio#cómo-correr-los-tests-localmente)
 * [Cómo armar un problema](Cómo-armar-un-problema)
   1. Especificación del problema
   2. Pruebas (`tests`)
