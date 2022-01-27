@@ -1,0 +1,31 @@
+# Prerrequisitos
+
+- [Saber hacer problemas para omegaUp.](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-escribir-problemas-para-omegaUp)
+- Saber usar git, y conocimiento básico de Python y C++.
+
+El propósito es usar git para coordinar el trabajo, así como pruebas automáticas
+que revisen que los problemas tienen entradas válidas y que las
+soluciones de prueba saquen los puntos esperados.
+
+La descripción del formato de estos archivos y la organización de las carpetas está en
+[este documento](https://docs.google.com/document/d/1OKOIdPMv3BasGZXqVmtVBWVIATrPfyPUbK8qXjXPwGU/edit).
+Te recomendamos leerlo **después** de leer la wiki.
+
+También, no olvides leer la sección de [convenciones](#convenciones).
+
+# Inicialización de un nuevo repositorio
+
+1. Crea un nuevo repositorio de git.
+2. Inicializa un [submódulo de git](https://git-scm.com/book/en/v2/Git-Tools-Submodules) en tu repositorio conteniendo
+al repositorio de `omegaUp-deploy` bajo una carpeta llamada `utils`.
+3. Copia la carpeta de `.github` del [repositorio de ejemplo](https://github.com/omegaup/ofmi-archive) (particularmente los contenidos de `.github/workflows`), y crea
+los siguientes [secretos](https://docs.github.com/en/actions/security-guides/encrypted-secrets) en tu repositorio:
+  * `OMEGAUP_API_TOKEN`: Pon aquí tu token para la API de omegaUp
+  * `SLACK_WEBHOOK_URL`: Opcionalmente, pon aquí un [webhook url](https://api.slack.com/messaging/webhooks) para recibir notificaciones en Slack sobre tu flujo.
+4. Crea un archivo `problems.json` en la raíz del proyecto con una lista de problemas vacía.
+   Este es el punto de entrada de los scripts.
+   [Puedes ver un ejemplo del formato en el repositorio de ejemplo.](https://github.com/omegaup/ofmi-archive/blob/main/problems.json).
+
+Si todo está funcionando correctamente, debería haber corrido el flujo de `build-test-deploy` sin realizar nada, ya que la lista de problemas está vacía.
+
+Ahora puedes avanzar a la siguiente sección, para crear un nuevo problema.
