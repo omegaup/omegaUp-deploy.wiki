@@ -29,3 +29,29 @@ los siguientes [secretos](https://docs.github.com/en/actions/security-guides/enc
 Si todo está funcionando correctamente, debería haber corrido el flujo de `build-test-deploy` sin realizar nada, ya que la lista de problemas está vacía.
 
 Ahora puedes avanzar a la siguiente sección, para crear un nuevo problema.
+
+# Cómo correr los tests localmente
+
+Cambiar el directorio a la raíz del proyecto.
+
+Si no lo has hecho aún, la primera vez necesitas bajar el submódulo de utilidades para omegaUp:
+
+```shell
+git submodule init && git submodule update
+```
+
+Asegúrate de tener instalado lo siguiente:
+
+- [Python 3](https://www.python.org/downloads/),
+- [pipenv](https://github.com/pypa/pipenv) (`pip install pipenv`),
+- **y** la versión más reciente de **[Docker](https://docs.docker.com/get-docker/)**.
+
+Después, aún desde la raíz del proyecto, corre
+
+```shell
+./utils/lint fix --all
+./utils/runtests.py --all --overwrite-outs
+```
+
+El `--all` en runtests sirve para correr los tests de todos los problemas, si no lo usas, se corre solo el test del problema que modificaste en tu local.
+El `--overwrite-outs` sirve para cuando los problemas ya tienen casos y solución oficial, ignora los `.out` que existan y los vuelve a generar.
