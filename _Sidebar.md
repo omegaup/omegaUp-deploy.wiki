@@ -4,11 +4,11 @@
   2. [Inicialización de un nuevo repositorio](Inicialización-del-repositorio#inicialización-de-un-nuevo-repositorio)
   3. [Cómo correr los tests localmente](Inicialización-del-repositorio#cómo-correr-los-tests-localmente)
 * [Cómo armar un problema](Cómo-armar-un-problema)
-  1. Especificación del problema
-  2. Pruebas (`tests`)
-  3. Solución oficial (`solutions/solution.[lang]`)
-  4. Otras soluciones (`solutions`)
-  5. Casos (`cases`)
-  6. Redacción (`statements/es.markdown`)
-  7. Explicación (`solutions/es.markdown`)
+  1. [Especificación del problema](Especificación-del-problema)
+  2. [Pruebas (`tests`)](Pruebas)
+  3. [Solución oficial (`solutions/solution.[lang]`)](Solución-oficial)
+  4. [Otras soluciones (`solutions`)][Otras-soluciones]
+  5. [Casos (`cases`)](Casos)
+  6. [Redacción (`statements/es.markdown`)](Redacción)
+  7. [Explicación (`solutions/es.markdown`)](Explicación)
 * [Convenciones](Convenciones)
