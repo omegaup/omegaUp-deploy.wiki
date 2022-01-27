@@ -52,6 +52,5 @@ Después, aún desde la raíz del proyecto, corre
 ./utils/lint fix --all
 ./utils/runtests.py --all --overwrite-outs
 ```
-
-El `--all` en runtests sirve para correr los tests de todos los problemas, si no lo usas, se corre solo el test del problema que modificaste en tu local.
-El `--overwrite-outs` sirve para cuando los problemas ya tienen casos y solución oficial, ignora los `.out` que existan y los vuelve a generar.
+* `--all` especifica que quieres correr los tests de todos los problemas. Si no lo usas, se corren solamente tests de los problemas que se han modificado.
+* `--overwrite-outs` especifica que ignore los archivos `.out` si ya existen: cuando los problemas ya tienen casos y solución oficial esto ayuda a que si cambiaron los casos o las soluciones, las salidas siempre sean acordes con la solución oficial.
