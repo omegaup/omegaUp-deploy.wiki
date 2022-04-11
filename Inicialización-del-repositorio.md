@@ -21,7 +21,7 @@ este repositorio ([`omegaUp-deploy`](https://github.com/omegaup/omegaUp-deploy))
     * `git submodule add https://github.com/omegaup/omegaUp-deploy.git utils`
 3. Copia la carpeta de `.github` del [repositorio de ejemplo](https://github.com/omegaup/ofmi-archive) (particularmente los contenidos de `.github/workflows`), y crea
 los siguientes [secretos](https://docs.github.com/en/actions/security-guides/encrypted-secrets) en tu repositorio:
-  * `OMEGAUP_API_TOKEN`: Pon aquí tu token para la API de omegaUp
+  * `OMEGAUP_API_TOKEN`: Pon aquí tu [token para la API de omegaUp](https://github.com/omegaup/omegaup/blob/main/frontend/server/src/Controllers/README.md#apiusercreateapitoken).
   * `SLACK_WEBHOOK_URL`: Opcionalmente, pon aquí un [webhook url](https://api.slack.com/messaging/webhooks) para recibir notificaciones en Slack sobre tu flujo.
 4. Crea un archivo `problems.json` en la raíz del proyecto con una lista de problemas vacía.
    Este es el punto de entrada de los scripts.
