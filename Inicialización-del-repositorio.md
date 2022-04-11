@@ -17,7 +17,7 @@ También, no olvides leer la sección de [convenciones](Convenciones).
 
 1. Crea un nuevo repositorio de git.
 2. Inicializa un [submódulo de git](https://git-scm.com/book/en/v2/Git-Tools-Submodules) en tu repositorio conteniendo
-al repositorio de `omegaUp-deploy` bajo una carpeta llamada `utils`.
+este repositorio ([`omegaUp-deploy`](https://github.com/omegaup/omegaUp-deploy)) bajo una carpeta llamada `utils`.
 3. Copia la carpeta de `.github` del [repositorio de ejemplo](https://github.com/omegaup/ofmi-archive) (particularmente los contenidos de `.github/workflows`), y crea
 los siguientes [secretos](https://docs.github.com/en/actions/security-guides/encrypted-secrets) en tu repositorio:
   * `OMEGAUP_API_TOKEN`: Pon aquí tu token para la API de omegaUp
