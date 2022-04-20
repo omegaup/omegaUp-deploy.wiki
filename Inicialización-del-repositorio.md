@@ -26,7 +26,7 @@ los siguientes [secretos](https://docs.github.com/en/actions/security-guides/enc
 4. Crea un archivo `problems.json` en la raíz del proyecto con una lista de problemas vacía.
    Este es el punto de entrada de los scripts.
    [Puedes ver un ejemplo del formato en el repositorio de ejemplo.](https://github.com/omegaup/ofmi-archive/blob/main/problems.json).
-5. Agrega un archivo `.lint.config.json` en la raíz del proyecto. [(Ejemplo)](https://github.com/omegaup/ofmi-archive/blob/main/.lint.config.json)
+5. Agrega un archivo [`.lint.config.json`](https://github.com/omegaup/ofmi-archive/blob/main/.lint.config.json) en la raíz del proyecto. Si tu proyecto utiliza Python, probablemente te interese también un [`.pylintrc`](https://github.com/omegaup/ofmi-archive/blob/main/.pylintrc).
 
 Si todo está funcionando correctamente, debería haber corrido el flujo de `build-test-deploy` sin realizar nada, ya que la lista de problemas está vacía.
 
