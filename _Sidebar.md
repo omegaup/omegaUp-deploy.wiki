@@ -3,7 +3,7 @@
   1. [Prerrequisitos](Inicialización-del-repositorio#prerrequisitos)
   2. [Inicialización de un nuevo repositorio](Inicialización-del-repositorio#inicialización-de-un-nuevo-repositorio)
   3. [Cómo correr los tests localmente](Inicialización-del-repositorio#cómo-correr-los-tests-localmente)
-* Cómo armar un problema
+* [Cómo armar un problema](Como-armar-un-problema)
   1. [Especificación del problema](Especificación-del-problema)
   2. [Pruebas (`tests`)](Pruebas)
   3. [Solución oficial (`solutions/solution.[lang]`)](Solución-oficial)
