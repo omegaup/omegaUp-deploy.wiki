@@ -3,8 +3,8 @@
   línea con la carpeta del problema a `problems.json`, que está en la raíz
   del proyecto.
   - El alias del problema en `settings.json` **no** se determina
-    hasta que se escribe la redacción final. Puedes usar el alias temporal
-    `dummy-ofmi` mientras tanto.
+    hasta que se escribe la redacción final. Puedes usar un alias temporal
+    mientras tanto. (En la OFMI utilizamos `dummy-ofmi`.)
   - A partir de ahora, todas las instrucciones del README se refieren a
     archivos dentro de la carpeta que acabas de crear.
 - Escribe una descripción del problema en `statements/es.markdown`,
