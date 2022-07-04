@@ -57,10 +57,9 @@
 # Checklist de revisión
 
 - [ ] El problema está en `problems.json`
-- `settings.json` tiene:
-  - [ ] Visibilidad privada
-  - [ ] Alias dummy
-  - [ ] Permisos de en omegaUp para el grupo adecuado
+- [ ] `settings.json`: Visibilidad privada
+- [ ] `settings.json`: Alias dummy
+- [ ] `settings.json`: Permisos de en omegaUp para el grupo adecuado
 - [ ] Hay al menos un caso de ejemplo en `cases`
 - [ ] `examples/sample.{in,out}` apuntan al caso correcto
 - [ ] `tests.json` existe y checa el score del problema
