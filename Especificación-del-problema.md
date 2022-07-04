@@ -43,9 +43,9 @@
   Aquí va la descripción del caso de ejemplo. Nota que arriba no se usó el
   nombre del directorio `examples/` ni la extensión de los archivos.
   ||examplefile
-  caso_mas_grande
+  caso_sin_descripción
   ||examplefile
-  caso_mas_complicado
+  caso_más_complicado
   ||description
   No es necesario agregar una descripción en cada caso, pero se recomienda que
   se haga.
