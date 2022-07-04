@@ -6,3 +6,8 @@ Puedes descargar todos los artefactos (incluyendo los logs completos) desde la p
 
 Por favor también abre un issue en este repositorio (o haz un pull request!) si encontraste un nuevo error
 que no estemos imprimiendo amigablemente desde los logs de GitHub.
+
+# Mi "invalid-case" está dando VE
+
+Eso quiere decir que o tu validador tuvo un error de ejecución mientras evaluaba el caso de prueba, o que no
+imprimió en `stderr` el error esperado por `.expected-output`.
