@@ -11,6 +11,9 @@
   archivo a los casos conteniendo el identificador de su subtarea, para
   poder distinguir a qué subtarea pertenecen.
   [Aquí hay un ejemplo.](https://github.com/ComiteMexicanoDeInformatica/OMI-2018/tree/master/omi/Convertidor)
+- Te sugerimos que las pruebas tengan comentarios explicando qué condiciones
+  de la entrada están validando, así como mensajes de error en las validaciones,
+  para poder saber por qué un caso de prueba fue rechazado.
 - Agrega el validador que creaste a `tests/tests.json`. Si tu validador se llama
   `test-validator.py`, el archivo se vería así:
   ```json
