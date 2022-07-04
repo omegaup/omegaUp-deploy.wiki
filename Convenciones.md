@@ -2,15 +2,6 @@
   (ver la sección de [Casos](Casos)), sólamente se hace
   commit a las entradas de los casos de prueba (`.in`). Los `.out` se generan
   automáticamente con la solución oficial.
-- Cuando hay casos agrupados, el primer caso en el `testplan` debe tener el
-  valor entero del grupo, y todos los demás 0. Por ejemplo:
-
-  ```
-  group.1 40
-  group.2 0
-  group.3 0
-  ```
-
 - Los tests tienen que tener comentarios explicando qué condiciones están
   evaluando de la entrada.
 - Todos los archivos de texto deben de estar en encoding UTF-8, con fin de
