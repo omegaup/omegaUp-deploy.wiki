@@ -56,12 +56,13 @@
 
 # Checklist de revisión
 
-- [ ] El problema está en `problems.json`
-- [ ] `settings.json`: Visibilidad privada
-- [ ] `settings.json`: Alias dummy
-- [ ] `settings.json`: Permisos de en omegaUp para el grupo adecuado
+- [ ] El problema está en `problems.json`.
+- [ ] `settings.json`: Visibilidad privada.
+- [ ] `settings.json`: Alias dummy.
+- [ ] `settings.json`: Permisos de en omegaUp para el grupo adecuado.
 - [ ] Redacción en `statements/es.markdown`.
-- [ ] Hay al menos un caso de ejemplo en `cases`
-- [ ] `examples/sample.{in,out}` apuntan al caso correcto
-- [ ] `tests.json` existe y checa el score del problema
-- [ ] Los logs del pull request dicen que el problema fue verificado
+- [ ] Hay al menos un caso de ejemplo en `cases`.
+- [ ] `testplan` sumando 100 puntos.
+- [ ] `examples/sample.{in,out}` apuntan al caso correcto.
+- [ ] `tests.json` existe y checa el score del problema.
+- [ ] Los logs del pull request dicen que el problema fue verificado.
