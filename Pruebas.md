@@ -3,7 +3,7 @@
   - Sugerimos utilizar Python con
     [libomegaup](https://github.com/omegaup/libomegaup). Puedes revisar otros
     problemas de concursos pasados para ver cómo escribir las pruebas.
-- Para problemas de C++, el evaluador debe checar que la entrada sea válida
+- El evaluador debe checar que la entrada sea válida
   y que sigue _exactamente_ el formato descrito, cuidando en particular
   los espacios en blanco y saltos de línea.
 - Las pruebas tienen que considerar los límites especiales que pueden
