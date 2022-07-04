@@ -63,3 +63,4 @@
 - [ ] Hay al menos un caso de ejemplo en `cases`
 - [ ] `examples/sample.{in,out}` apuntan al caso correcto
 - [ ] `tests.json` existe y checa el score del problema
+- [ ] Los logs del pull request dicen que el problema fue verificado
