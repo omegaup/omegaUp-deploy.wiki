@@ -60,6 +60,7 @@
 - [ ] `settings.json`: Visibilidad privada
 - [ ] `settings.json`: Alias dummy
 - [ ] `settings.json`: Permisos de en omegaUp para el grupo adecuado
+- [ ] Redacción en `statements/es.markdown`.
 - [ ] Hay al menos un caso de ejemplo en `cases`
 - [ ] `examples/sample.{in,out}` apuntan al caso correcto
 - [ ] `tests.json` existe y checa el score del problema
