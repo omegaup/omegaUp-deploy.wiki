@@ -29,3 +29,7 @@
     conteniendo la razón por la que esperamos que el validador rechace ese caso.
     En general, este string es el mensaje asociado a la función de aserción que esperamos
     que falle para ese caso.
+  - El evaluador verificará que los casos de prueba reciban `WA` (wrong answer) del validador
+    de casos, y adicionalmente revisará que el flujo de error estándar (stderr) del validador
+    contenga el string que está en el archivo `.expected-failure`. **El veredicto final es `VE` si
+    no se encontró el string esperado en el flujo de error estándar del evaluador.**
