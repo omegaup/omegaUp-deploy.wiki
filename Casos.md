@@ -28,8 +28,17 @@
   - Si generar los archivos `.out` toma mucho tiempo o es necesario generarlos
     a mano por cualquier razón, hay que agregar el código que los generó en la
     raíz del problema, con el nombre `output-generator.[lang]`.
-- Haz un `testplan` para tus casos. No puede tener puntos decimales y
-  necesariamente debe sumar 100.
+- Haz un `testplan` para tus casos.
+  + La convención en la OFMI es que el valor de los casos no puede tener puntos
+    decimales, y el problema necesariamente debe sumar 100 puntos.
+  + Cuando hay casos agrupados, la convención es que el primer caso en el
+    `testplan` debe tener el valor entero del grupo, y todos los demás casos 0.
+    Por ejemplo:
+    ```
+    group.1 40
+    group.2 0
+    group.3 0
+    ```
 - Si es un problema con más de una salida válida, agrega en la raiz el
   `validator.[lang]` y cambia en `settings.json` la sección de `validator`:
   ```json
