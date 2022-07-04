@@ -31,5 +31,5 @@
     que falle para ese caso.
   - El evaluador verificará que los casos de prueba reciban `WA` (wrong answer) del validador
     de casos, y adicionalmente revisará que el flujo de error estándar (stderr) del validador
-    contenga el string que está en el archivo `.expected-failure`. **El veredicto final es `VE` si
-    no se encontró el string esperado en el flujo de error estándar del evaluador.**
+    contenga el string que está en el archivo `.expected-failure`. **El veredicto final es `VE`
+    (validator error) si no se encontró el string esperado en el flujo de error estándar del evaluador.**
