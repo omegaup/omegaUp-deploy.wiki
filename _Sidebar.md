@@ -12,3 +12,4 @@
   6. [Redacción (`statements/es.markdown`)](Redacción)
   7. [Explicación (`solutions/es.markdown`)](Explicación)
 * [Convenciones](Convenciones)
+* [Ayuda y Preguntas Frecuentes](Ayuda-y-Preguntas-Frecuentes-(FAQ))
