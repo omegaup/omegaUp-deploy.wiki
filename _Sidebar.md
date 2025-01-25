@@ -11,5 +11,6 @@
   5. [Casos (`cases`)](Casos)
   6. [Redacción (`statements/es.markdown`)](Redacción)
   7. [Explicación (`solutions/es.markdown`)](Explicación)
+* [Cómo crear un concurso](https://github.com/omegaup/omegaUp-deploy/wiki/C%C3%B3mo-crear-un-concurso)
 * [Convenciones](Convenciones)
 * [Ayuda y Preguntas Frecuentes](Ayuda-y-Preguntas-Frecuentes-(FAQ))
